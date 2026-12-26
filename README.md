@@ -1,3 +1,57 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Depth Image I/O for Stable Diffusion WebUI: Your Own Depth Maps
+
+**An Automatic1111 extension that feeds your own depth image to the Stable Diffusion depth2img model. The SECourses tutorial uses it to make 3D text art without Photoshop.**
+
+<a href="https://www.patreon.com/c/SECourses"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses on Patreon"></a>
+<a href="https://furkangozukara.com/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=TBq1bhY8BOc"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **SECourses keeps this copy for its Patreon members.** Our own 1-click installers, apps and updates are on Patreon: **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Questions? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [AnonymousCervine/depth-image-io-for-SDWebui](https://github.com/AnonymousCervine/depth-image-io-for-SDWebui)
+
+Depth Image I/O by AnonymousCervine lets you load a custom depth map for the Stable Diffusion 2 depth model in Automatic1111. The map can come from a 3D program, from another photo or from a simple picture that you draw.
+
+SECourses added the tutorial link to this copy. In the video, white text on a black background becomes the depth map, and Stable Diffusion turns it into cinematic 3D lettering. It also explains the main rule: the template must be one eighth of the target size, for example 64 x 64 for a 512 x 512 image.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=TBq1bhY8BOc"><img src="https://img.youtube.com/vi/TBq1bhY8BOc/maxresdefault.jpg" width="100%" alt="Make Epic 3D Text With Free AI, No Photoshop or Design Skills: Stable Diffusion Depth (2023)"></a><br><a href="https://www.youtube.com/watch?v=TBq1bhY8BOc"><b>Make Epic 3D Text With Free AI, No Photoshop or Design Skills: Stable Diffusion Depth (2023)</b></a><br><a href="https://furkangozukara.com/videos/how-to-generate-stunning-epic-text-by-stable-diffusion-ai-no/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=C_mJI4U23nQ"><img src="https://img.youtube.com/vi/C_mJI4U23nQ/maxresdefault.jpg" width="100%" alt="Make Epic 3D Text Art From Plain Text With Stable Diffusion ControlNet (Free, 2023)"></a><br><a href="https://www.youtube.com/watch?v=C_mJI4U23nQ"><b>Make Epic 3D Text Art From Plain Text With Stable Diffusion ControlNet (Free, 2023)</b></a><br><a href="https://furkangozukara.com/videos/generate-text-arts-fantastic-logos-by-using-controlnet-stable/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [AI Image Generation and Editing Apps](https://furkangozukara.com/topics/ai-image/): Text-to-image and image editing apps and guides: Qwen Image, FLUX, HiDream, SANA, Forge, Automatic1111, InstantID, IC-Light, background removal and more.
+- [Stable Diffusion Tutorials, Automatic1111 Web UI & Google Colab Guides, DreamBooth, Textual Inversion / Embedding, LoRA, AI Upscaling, Video to Anime](https://furkangozukara.com/playlists/stable-diffusion-tutorials-automatic1111-web-ui-google-colab-guides/): Stable Diffusion Tutorials - Automatic1111 and Google Colab Guides - DreamBooth Training - Textual Inversion - Text Embedding - LoRA Training - AI Upscaling -.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Automatic1111 SD Web UI 1-Click Installer: SDXL, ControlNet, xFormers](https://www.patreon.com/posts/86307255)**: Automatic1111 SD Web UI 1-click installer V13 for Windows, RunPod and Massed Compute with ADetailer, ControlNet, Deforum and xFormers, tested on an RTX 5090. ([guide](https://furkangozukara.com/apps/automatic1111-sd-web-ui-1-click-installer-sdxl-controlnet-xformers/))
+- **[Stable Diffusion WebUI Forge NEO: 1-Click Installer for Windows & Cloud](https://www.patreon.com/posts/138694680)**: Forge NEO is the up-to-date, maintained Forge Web UI; the installer sets it up with Torch 2.13.0, CUDA 13 and precompiled xFormers and Flash Attention. ([guide](https://furkangozukara.com/apps/stable-diffusion-webui-forge-neo-1-click-installer-for-windows-cloud/))
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # Depth Image I/O for stable-diffusion-webui
 An extension to allow managing custom depth inputs to Stable Diffusion depth2img models for the stable-diffusion-webui repo.
 
